@@ -45,7 +45,7 @@
     },
     "type": "module",
     "engines": {
-        "node": ">= 20"
+        "node": ">= 22"
     },
     "funding": {
         "type": "github",
